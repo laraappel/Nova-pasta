@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap");
+
+.login-page {
+  --agro: #16a34a;
+  --agro-dark: #166534;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  max-width: 390px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #fff;
+  font-family: "Nunito", system-ui, sans-serif;
+  padding: 36px 22px 32px;
+  text-align: center;
+}
+
+.login-page__logo {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--agro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  box-shadow: 0 8px 24px rgba(22, 163, 74, 0.25);
+}
+
+.login-page__brand {
+  font-size: 26px;
+  font-weight: 900;
+  color: var(--agro-dark);
+  letter-spacing: -0.5px;
+  margin-bottom: 6px;
+}
+
+.login-page__tagline {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 32px;
+}
+
+.login-field {
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+.login-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.login-field input {
+  width: 100%;
+  padding: 13px 14px;
+  border-radius: 12px;
+  border: 1.5px solid var(--line);
+  font-size: 15px;
+  font-family: inherit;
+  background: #f9fafb;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.login-field input:focus {
+  border-color: var(--agro);
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
+}
+
+.login-forgot {
+  display: block;
+  text-align: left;
+  margin: -8px 0 22px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--agro);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.login-btn-primary {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  background: var(--agro);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 800;
+  font-family: inherit;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(22, 163, 74, 0.25);
+}
+
+.login-btn-primary:hover {
+  background: var(--agro-dark);
+}
+
+.login-divider-text {
+  margin: 26px 0 14px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.login-btn-outline {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  border: 1.5px solid var(--agro);
+  background: #fff;
+  color: var(--agro);
+  font-size: 14px;
+  font-weight: 800;
+  font-family: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.login-btn-outline:hover {
+  background: #f0fdf4;
+}
+
+.login-error {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #b91c1c;
+  font-weight: 700;
+}

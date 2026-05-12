@@ -1,0 +1,165 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap");
+
+.notif-page {
+  --agro: #16a34a;
+  --agro-dark: #166534;
+  max-width: 390px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f4f7f5;
+  font-family: "Nunito", system-ui, sans-serif;
+  padding-bottom: 88px;
+}
+
+.notif-head {
+  background: var(--agro);
+  padding: 16px 14px 14px;
+  position: sticky;
+  top: 0;
+  z-index: 6;
+}
+
+.notif-head__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.notif-head__title {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 900;
+  margin: 0;
+}
+
+.notif-head__badge {
+  background: #fff;
+  color: var(--agro-dark);
+  font-size: 11px;
+  font-weight: 900;
+  padding: 5px 10px;
+  border-radius: 999px;
+}
+
+.notif-pills {
+  display: flex;
+  gap: 8px;
+}
+
+.notif-pill {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: none;
+  font-weight: 800;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.notif-pill.active {
+  background: #fff;
+  color: var(--agro-dark);
+}
+
+.notif-mark {
+  display: block;
+  width: calc(100% - 28px);
+  margin: 10px 14px 0;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--agro);
+  font-weight: 800;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.notif-list {
+  padding: 12px 14px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.notif-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 14px;
+  display: flex;
+  gap: 12px;
+  text-align: left;
+  border: 1.5px solid #e5e7eb;
+}
+
+.notif-card.unread {
+  border-color: var(--agro);
+  box-shadow: 0 0 0 1px rgba(22, 163, 74, 0.15);
+}
+
+.notif-card__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.notif-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.notif-card__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.notif-card__title {
+  font-size: 14px;
+  font-weight: 900;
+  color: #111827;
+  margin: 0;
+}
+
+.notif-urgent {
+  font-size: 10px;
+  font-weight: 900;
+  background: #ef4444;
+  color: #fff;
+  padding: 3px 8px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.notif-card__desc {
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.45;
+  margin: 0 0 8px;
+}
+
+.notif-card__foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.notif-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--agro);
+}

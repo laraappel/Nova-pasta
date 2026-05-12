@@ -1,0 +1,194 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap");
+
+.perfil-app {
+  --agro: #16a34a;
+  --agro-dark: #166534;
+  max-width: 390px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f4f7f5;
+  font-family: "Nunito", system-ui, sans-serif;
+  padding-bottom: 88px;
+}
+
+.perfil-hero {
+  background: var(--agro);
+  padding: 28px 18px 22px;
+  text-align: center;
+}
+
+.perfil-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.perfil-name {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 900;
+  margin: 0 0 4px;
+}
+
+.perfil-email {
+  color: #bbf7d0;
+  font-size: 14px;
+  margin: 0;
+}
+
+.perfil-badge-row {
+  padding: 14px 18px 0;
+  text-align: left;
+}
+
+.perfil-badge-row span {
+  font-size: 13px;
+  color: #4b5563;
+  font-weight: 700;
+}
+
+.perfil-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #dcfce7;
+  color: var(--agro-dark);
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.perfil-card {
+  margin: 12px 14px;
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #e8eeea;
+  overflow: hidden;
+}
+
+.perfil-card__title {
+  padding: 14px 16px 0;
+  font-size: 13px;
+  font-weight: 900;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.perfil-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-top: 1px solid #f3f4f6;
+  text-align: left;
+}
+
+.perfil-row:first-of-type {
+  border-top: none;
+}
+
+.perfil-row__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4b5563;
+}
+
+.perfil-row__text strong {
+  display: block;
+  font-size: 14px;
+  color: #111827;
+}
+
+.perfil-row__text small {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.perfil-row__chev {
+  margin-left: auto;
+  color: #9ca3af;
+  font-weight: 900;
+}
+
+.perfil-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  padding: 0 14px 12px;
+}
+
+.perfil-stat {
+  background: #fff;
+  border-radius: 14px;
+  padding: 12px 8px;
+  text-align: center;
+  border: 1.5px solid #e8eeea;
+}
+
+.perfil-stat__label {
+  font-size: 11px;
+  font-weight: 800;
+  color: #6b7280;
+}
+
+.perfil-stat__value {
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.perfil-stat--a {
+  border-color: rgba(22, 163, 74, 0.35);
+}
+.perfil-stat--a .perfil-stat__value {
+  color: var(--agro);
+}
+.perfil-stat--b {
+  border-color: rgba(37, 99, 235, 0.35);
+}
+.perfil-stat--b .perfil-stat__value {
+  color: #2563eb;
+}
+.perfil-stat--c {
+  border-color: rgba(147, 51, 234, 0.35);
+}
+.perfil-stat--c .perfil-stat__value {
+  color: #9333ea;
+}
+
+.perfil-logout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: calc(100% - 28px);
+  margin: 8px 14px 16px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1.5px solid #ef4444;
+  background: #fff;
+  color: #ef4444;
+  font-weight: 900;
+  font-size: 15px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.perfil-foot {
+  text-align: center;
+  font-size: 11px;
+  color: #9ca3af;
+  line-height: 1.6;
+  padding: 0 16px 8px;
+}

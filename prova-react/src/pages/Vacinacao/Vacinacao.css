@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap");
+
+.vac-page {
+  --agro: #16a34a;
+  --agro-dark: #166534;
+  max-width: 390px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f4f7f5;
+  font-family: "Nunito", system-ui, sans-serif;
+  padding-bottom: 88px;
+}
+
+.vac-header {
+  background: var(--agro);
+  padding: 12px 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 6;
+}
+
+.vac-header__top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vac-header__back {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.vac-header__title {
+  flex: 1;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 900;
+  margin: 0;
+}
+
+.vac-tabs {
+  display: flex;
+  gap: 0;
+  margin-top: 12px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.25);
+}
+
+.vac-tab {
+  flex: 1;
+  padding: 10px 0 12px;
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.75);
+  font-weight: 800;
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+}
+
+.vac-tab.active {
+  color: #fff;
+  border-bottom-color: #fff;
+}
+
+.vac-body {
+  padding: 18px 16px 24px;
+  background: #f4f7f5;
+}
+
+.vac-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.vac-field {
+  margin-bottom: 14px;
+}
+
+.vac-field .req {
+  color: #dc2626;
+}
+
+.vac-input,
+.vac-select,
+.vac-textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1.5px solid #e5e7eb;
+  background: #fff;
+  font-size: 14px;
+  font-family: inherit;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.vac-textarea {
+  resize: none;
+  min-height: 80px;
+}
+
+.vac-submit {
+  width: 100%;
+  margin-top: 8px;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: var(--agro);
+  color: #fff;
+  font-weight: 900;
+  font-size: 15px;
+  font-family: inherit;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.vac-history {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vac-history-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 14px;
+  border: 1px solid #e8eeea;
+  text-align: left;
+}
+
+.vac-history-card h3 {
+  margin: 0 0 4px;
+  font-size: 14px;
+  font-weight: 900;
+  color: #111827;
+}
+
+.vac-history-card p {
+  margin: 0;
+  font-size: 12px;
+  color: #6b7280;
+  line-height: 1.45;
+}
+
+.vac-empty {
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+  padding: 24px 8px;
+}
